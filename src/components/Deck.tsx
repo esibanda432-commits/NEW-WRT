@@ -84,10 +84,9 @@ export default function Deck({ onOpen }: { onOpen: (id: PanelId) => void }) {
   return (
     <section className="deck" aria-label="Explore White Raven" aria-roledescription="carousel">
       <div className="deck-fx" aria-hidden="true">
-        <i className="fx-ring a" /><i className="fx-ring b" /><i className="fx-ring c" />
+        <i className="fx-ring" />
         <i className="fx-rail l" /><i className="fx-rail r" />
         <i className="fx-sweep" />
-        {[8, 22, 36, 64, 78, 92].map((x, i) => <i key={x} className={`fx-dia d${i}`} style={{ left: `${x}%` }} />)}
       </div>
       <div className="deck-head">
         <p className="kicker">Explore</p>
@@ -132,11 +131,9 @@ export default function Deck({ onOpen }: { onOpen: (id: PanelId) => void }) {
             >
               <span className="cf-inner">
                 <span className="cf-shine" aria-hidden="true" />
-                <span className="cf-corner c1" /><span className="cf-corner c2" /><span className="cf-ticks" />
-                <BigIcon id={p.id} />
                 <span className="cf-top">
-                  <span className="cf-num">{String(i + 1).padStart(2, '0')}</span>
-                  <span className="cf-code">WRT · {String(i + 1).padStart(2, "0")}</span>
+                                    <BigIcon id={p.id} />
+                  <span className="cf-code">{String(i + 1).padStart(2, "0")}</span>
                 </span>
                 <span className="cf-label">{p.label}</span>
                 <span className="cf-teaser">{p.teaser}</span>
